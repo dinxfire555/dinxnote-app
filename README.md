@@ -2,6 +2,8 @@
 
 # DinxNote: AI Link Saver & Summarizer
 
+*Don't let things slip away.*
+
 **Save a link today, find it months later.**
 
 DinxNote is a Chrome extension that reads the page you're on, writes down the key points in your language and files the link by topic. All in a panel beside the page.

@@ -2,6 +2,8 @@
 
 # DinxNote: lưu link, AI tóm tắt theo chủ đề
 
+*Đừng để điều hay trôi mất.*
+
 **Lưu link hôm nay, tìm lại được sau nhiều tháng.**
 
 DinxNote là extension cho Chrome: đọc trang bạn đang mở, ghi lại ý chính bằng ngôn ngữ của bạn và xếp link theo chủ đề. Tất cả trong một khung nhỏ cạnh trang.
