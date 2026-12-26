@@ -19,7 +19,7 @@ English · [Tiếng Việt](README.vi.md)
 - **Find it again.** Search by word, topic, source or tag.
 - **Ask your links.** Ask a question in your own words. The answer shows which saved links it came from.
 
-The panel and the summaries come in English, Vietnamese, Chinese, Japanese, Spanish, French and Portuguese.
+The panel comes in 9 languages: English, Vietnamese, Chinese, Japanese, Korean, German, French, Spanish and Portuguese. Summaries can be written in 19 languages, or in the page’s own language.
 
 | Every link, filed by topic | Ask your saved links |
 |---|---|

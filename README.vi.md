@@ -19,7 +19,7 @@ DinxNote là extension cho Chrome: đọc trang bạn đang mở, ghi lại ý c
 - **Tìm lại.** Tìm theo chữ, chủ đề, nguồn hoặc tag.
 - **Hỏi kho link.** Hỏi bằng lời của bạn. Câu trả lời ghi rõ lấy từ link nào.
 
-Giao diện và bản tóm tắt có tiếng Việt, Anh, Trung, Nhật, Tây Ban Nha, Pháp và Bồ Đào Nha.
+Giao diện có 9 ngôn ngữ: Việt, Anh, Trung, Nhật, Hàn, Đức, Pháp, Tây Ban Nha và Bồ Đào Nha. Bản tóm tắt viết được bằng 19 ngôn ngữ, hoặc theo ngôn ngữ của bài.
 
 | Mọi link, xếp theo chủ đề | Hỏi lại kho link |
 |---|---|
