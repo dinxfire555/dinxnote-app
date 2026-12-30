@@ -8,7 +8,7 @@
 
 DinxNote is a Chrome extension that reads the page you're on, writes down the key points in your language and files the link by topic. All in a panel beside the page.
 
-**Coming soon to the Chrome Web Store.** Until then, take a look at [dinxnote.com](https://dinxnote.com).
+**[Add DinxNote to Chrome](https://chromewebstore.google.com/detail/lpebgmbpnbfdnloneiohgglplmaacfpo)** from the Chrome Web Store, or read more at [dinxnote.com](https://dinxnote.com).
 
 English · [Tiếng Việt](README.vi.md)
 

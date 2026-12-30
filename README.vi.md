@@ -8,7 +8,7 @@
 
 DinxNote là extension cho Chrome: đọc trang bạn đang mở, ghi lại ý chính bằng ngôn ngữ của bạn và xếp link theo chủ đề. Tất cả trong một khung nhỏ cạnh trang.
 
-**Sắp có trên Chrome Web Store.** Trong lúc chờ, mời bạn xem [dinxnote.com](https://dinxnote.com/vi).
+**[Thêm DinxNote vào Chrome](https://chromewebstore.google.com/detail/lpebgmbpnbfdnloneiohgglplmaacfpo)** từ Chrome Web Store, hoặc xem thêm ở [dinxnote.com](https://dinxnote.com/vi).
 
 [English](README.md) · Tiếng Việt
 
