@@ -60,7 +60,7 @@ DinxNote's server doesn't store link addresses, page text or summaries. If you t
 
 ## Plans
 
-The Free plan needs no account and works with your own AI. Pro adds unlimited links, sync across computers, statistics and DinxNote AI. Pro Max adds more DinxNote AI. Paid plans aren't on sale yet. See [current limits and prices](https://dinxnote.com/pricing).
+The Free plan needs no account and works with your own AI. Pro adds unlimited links, sync across computers, statistics and DinxNote AI. Pro Max adds more DinxNote AI. See [current limits and prices](https://dinxnote.com/pricing).
 
 ## Questions, ideas and problems
 

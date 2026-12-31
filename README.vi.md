@@ -60,7 +60,7 @@ Máy chủ DinxNote không lưu địa chỉ link, nội dung bài hay bản tó
 
 ## Các gói
 
-Gói Miễn phí không cần tài khoản và dùng được với AI của bạn. Pro có thêm link không giới hạn, đồng bộ nhiều máy, thống kê và DinxNote AI. Pro Max có nhiều lượt DinxNote AI hơn. Các gói trả phí chưa mở bán. Xem [hạn mức và giá hiện tại](https://dinxnote.com/vi/pricing).
+Gói Miễn phí không cần tài khoản và dùng được với AI của bạn. Pro có thêm link không giới hạn, đồng bộ nhiều máy, thống kê và DinxNote AI. Pro Max có nhiều lượt DinxNote AI hơn. Xem [hạn mức và giá hiện tại](https://dinxnote.com/vi/pricing).
 
 ## Câu hỏi, góp ý và báo lỗi
 
